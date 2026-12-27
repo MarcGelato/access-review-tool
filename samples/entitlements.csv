@@ -1,0 +1,22 @@
+username,display_name,department,employment_status,role,privilege_level,last_login,account_created,manager
+mpallotto,Marc Pallotto,IT,active,user_admin,admin,2026-12-26,2023-12-04,jsmith
+mpallotto,Marc Pallotto,IT,active,access_approver,admin,2026-12-26,2023-12-04,jsmith
+rchen,Rachel Chen,Finance,active,vendor_create,elevated,2026-12-20,2022-03-14,akumar
+rchen,Rachel Chen,Finance,active,payment_approve,elevated,2026-12-20,2022-03-14,akumar
+dgarcia,David Garcia,Sales,terminated,crm_user,standard,2026-09-30,2021-06-01,bwilson
+dgarcia,David Garcia,Sales,terminated,vpn_access,standard,2026-09-30,2021-06-01,bwilson
+dgarcia,David Garcia,Sales,terminated,email_access,standard,2026-09-30,2021-06-01,bwilson
+sjohnson,Sarah Johnson,HR,active,hr_portal,standard,2026-08-15,2020-01-20,akumar
+tkim,Tom Kim,Marketing,active,cms_admin,admin,2026-12-22,2023-09-11,bwilson
+alee,Amy Lee,Engineering,active,code_deploy,elevated,2026-12-27,2024-02-05,mpallotto
+bpatel,Brian Patel,Operations,active,inventory,standard,,2026-10-01,akumar
+jdoe,John Doe,IT,on_leave,server_admin,admin,2026-11-01,2019-05-06,jsmith
+mwong,Michelle Wong,Finance,active,payroll_process,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,reporting,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,expense_approve,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,budget_view,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,invoice_entry,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,vendor_view,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,gl_posting,elevated,2026-12-19,2022-11-28,akumar
+mwong,Michelle Wong,Finance,active,audit_export,elevated,2026-12-19,2022-11-28,akumar
+knguyen,Kevin Nguyen,Support,active,ticket_agent,standard,2026-12-27,2025-04-14,
